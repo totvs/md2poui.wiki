@@ -11,7 +11,7 @@ C:\
 └── zoologico\
     └── 01-atracoes\
     │   ├── README.md
-    └── 01-animais\
+    └── 02-animais\
     │   └── 01-zebra\
     │   |   ├── README.md
     │   └── 02-leao\
