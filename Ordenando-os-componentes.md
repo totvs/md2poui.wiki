@@ -1,4 +1,8 @@
-Por padrão o `md2thf` ordena alfabeticamente os componentes conforme são encontrados nas pastas de origem informada. Porém é possível definir a ordenação inserindo no início do nome da pasta o número da ordem que deseja criar.
+Por padrão o `md2thf` ordena alfabeticamente os componentes conforme são encontrados nas pastas de origem informada.
+
+Porém é possível definir a ordenação inserindo no início do nome da pasta o número da ordem que deseja criar.
+
+Durante a criação do componente, a numeração do mesmo é removida automaticamente.
 
 ## Exemplo
 
